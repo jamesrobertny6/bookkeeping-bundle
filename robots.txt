@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jamesrobertny6.github.io/bookkeeping-bundle/sitemap.xml
